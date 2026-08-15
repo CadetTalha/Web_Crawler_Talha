@@ -1,0 +1,42 @@
+=================================================================
+ENRICHMENT ANALYSIS REPORT (Corrected)
+=================================================================
+
+Total Records:           2010
+Real Websites Found:     1744 (86.8%)
+Auto-Approved (>=70):   584 (29.1%)
+Needs Manual Review:     975 (48.5%)
+Unreachable URLs:        185 (9.2%)
+Truly Failed:            0 (0.0%)
+Skipped (SPV/Shell):     265 (13.2%)
+Verified Accessible:     1559
+=================================================================
+
+Confidence Distribution (Searchable Companies Only):
+Confidence_Bucket
+0-30 (Poor)           434
+31-50 (Low)           219
+51-70 (Medium)        641
+71-85 (Good)          309
+86-100 (Excellent)    142
+
+Common Errors (among real searches):
+Search_Error
+Best candidate below threshold (score: 0)     304
+Best candidate below threshold (score: 40)     26
+Best candidate below threshold (score: 35)     25
+Best candidate below threshold (score: 30)     24
+Best candidate below threshold (score: 15)     23
+Best candidate below threshold (score: 25)     21
+Best candidate below threshold (score: 45)     20
+Best candidate below threshold (score: 5)      15
+Best candidate below threshold (score: 10)     11
+Best candidate below threshold (score: 46)      9
+
+Unreachable URL Breakdown:
+Search_Error
+Best candidate below threshold (score: 0)     77
+Best candidate below threshold (score: 30)    23
+Best candidate below threshold (score: 15)    23
+Best candidate below threshold (score: 5)     13
+Best candidate below threshold (score: 35)    11

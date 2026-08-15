@@ -1,0 +1,18 @@
+# Company Website Finder v2.0 — Dependencies
+# Install with: pip install -r requirements_v2.txt
+
+# Core data processing
+pandas>=1.5.0
+openpyxl>=3.0.0
+
+# Web scraping and search
+duckduckgo-search>=3.9.0
+requests>=2.28.0
+beautifulsoup4>=4.11.0
+lxml>=4.9.0
+
+# Domain parsing (critical for v2 accuracy)
+tldextract>=3.4.0
+
+# Optional but recommended for validation
+xlrd>=2.0.0
